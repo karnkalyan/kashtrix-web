@@ -16,7 +16,9 @@ export const PLATFORM_COLUMNS: MegaMenuColumn[] = [
     items: [
       { title: "NOC Dashboard", href: "/network-management", description: "Real-time network telemetry and fault isolation." },
       { title: "OLT/ONT Management", href: "/network-automation#olt", description: "GPON/XGS-PON optical terminal provisioning." },
-      { title: "Radius / PPPoE", href: "/oss#radius", description: "High-concurrency AAA session authentication." },
+      { title: "AI Agentic RADIUS", href: "/radius-management", description: "Autonomous FreeRADIUS AAA, CoA/PoD & BNG rebalancing." },
+      { title: "Cloud Playout (VPS)", href: "/cloud-playout", description: "24/7 broadcast TV & OTT playout deployed on any VPS." },
+      { title: "Digital Signage CMS", href: "/digital-signage", description: "Cloud & VPS multi-screen display fleet management." },
       { title: "BNG / BRAS / vBNG", href: "/network-automation#bng", description: "Multi-vendor broadband gateway orchestration." },
       { title: "TR-069 / USP", href: "/network-automation#tr069", description: "Auto-configuration server & CPE lifecycle." },
       { title: "Fiber GIS", href: "/network-management#gis", description: "Geospatial fiber topology & outage mapping." },

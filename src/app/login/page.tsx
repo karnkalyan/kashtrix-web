@@ -117,8 +117,8 @@ export default function LoginPage() {
             <span className="flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-[var(--text-link)]" /> Mutual TLS Enabled
             </span>
-            <Link href="/contact" className="hover:text-[var(--text-primary)]">
-              Forgot Hardware Key?
+            <Link href="/admin" className="font-semibold text-[var(--text-link)] hover:underline">
+              Admin Portal &amp; Change Password
             </Link>
           </div>
         </div>

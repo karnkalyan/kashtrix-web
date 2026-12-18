@@ -1,10 +1,13 @@
-# Kashtrix AI-Native Telecom OSS/BSS Platform
+# Kashtrix AI-Native Telecom OSS/BSS, Agentic RADIUS, Cloud Playout & Digital Signage Platform
 
-> Kashtrix is a unified, AI-native OSS/BSS, FreeRADIUS AAA, and Carrier-Grade Syslog CGNAT compliance platform designed for ISPs, WISPs, FTTH operators, and telecom providers.
+> Kashtrix is a unified, AI-native Telecom OSS/BSS, AI Agentic RADIUS Management System, Carrier-Grade Syslog CGNAT compliance server, Direct-VPS Cloud Playout engine, and Enterprise Digital Signage CMS platform.
 
-## Core Capabilities
+## Core Products & Capabilities
 - **BSS Core**: Subscriber Billing, CRM, Prepaid/Postpaid Plans, Automated Dunning, Multi-Tenant Reseller Accounting.
-- **OSS Core**: FreeRADIUS AAA, GPON OLT Provisioning (Huawei, ZTE, FiberHome, V-SOL), BNG Routing, TR-069 ACS Server, Fiber GIS Mapping.
+- **OSS Core**: GPON OLT Provisioning (Huawei, ZTE, Nokia, FiberHome, V-SOL), BNG Routing, TR-069 ACS Server, Fiber GIS Mapping.
+- **AI Agentic RADIUS Management System**: 100,000+ PPS Active-Active FreeRADIUS AAA, PPPoE/IPoE/DHCPv6/Hotspot, sub-120ms CoA/PoD speed shaping, AI anomaly detection, and autonomous BNG failover rebalancing.
+- **Cloud Playout (Direct VPS Deploy)**: 1-command Linux VPS 24/7 broadcast TV, IPTV, and OTT playout server with automated playlists, EPG, live SRT/RTMP/HLS/UDP switching, HTML5 overlays, auto-failover, and SCTE-35 ad markers.
+- **Enterprise Digital Signage CMS**: Cloud & private-VPS multi-screen signage platform with multi-zone 4K layouts, offline-first player caching, daypart scheduling, live widgets, video walls, and Proof-of-Play analytics.
 - **Carrier Syslog & CGNAT**: 100,000+ EPS Log Collector, Subsecond Subpoena Query Engine, SHA-256 HMAC Tamper-Proof Archiving.
 - **AI NOC & Agents**: Autonomous AI Employees for Ticket Isolation, Device Command Generation, Model Context Protocol (MCP) Server.
 
@@ -12,6 +15,9 @@
 - Homepage: https://kashtrix.com/
 - OSS Software: https://kashtrix.com/oss
 - BSS Software: https://kashtrix.com/bss
+- AI Agentic RADIUS Management: https://kashtrix.com/radius-management
+- Cloud Playout (VPS): https://kashtrix.com/cloud-playout
+- Digital Signage CMS: https://kashtrix.com/digital-signage
 - Carrier Syslog: https://kashtrix.com/syslog
 - AI Agents: https://kashtrix.com/ai-agents
 - Documentation: https://kashtrix.com/documentation

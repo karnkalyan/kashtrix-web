@@ -200,7 +200,14 @@ async function runAudit() {
     if (content.includes("getOrganizationSchema")) structuredDataTypes.push("Organization");
     if (content.includes("getWebsiteSchema")) structuredDataTypes.push("WebSite");
     if (content.includes("getSoftwareApplicationSchema")) structuredDataTypes.push("SoftwareApplication");
-    if (content.includes("getSyslogProductSchema") || content.includes("getOSSBSSProductSchema")) structuredDataTypes.push("Product");
+    if (
+      content.includes("getSyslogProductSchema") ||
+      content.includes("getOSSBSSProductSchema") ||
+      content.includes("getRadiusManagementProductSchema") ||
+      content.includes("getCloudPlayoutProductSchema") ||
+      content.includes("getDigitalSignageProductSchema")
+    )
+      structuredDataTypes.push("Product");
     if (content.includes("getBreadcrumbSchema")) structuredDataTypes.push("BreadcrumbList");
     if (content.includes("getFAQSchema")) structuredDataTypes.push("FAQPage");
 

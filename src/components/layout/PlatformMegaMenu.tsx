@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Server, Briefcase, Wrench, Sparkles, LayoutDashboard, Antenna, KeyRound, Network, Router, Map, BellRing, Activity, ContactRound, UsersRound, ReceiptText, CreditCard, Package, CircleDollarSign, Landmark, PanelsTopLeft, TicketCheck, MapPinned, PackageSearch, ClipboardList, Gauge, CalendarClock, Smartphone, RefreshCcw, Bot, BrainCircuit, ChartNoAxesCombined, UserMinus, TrendingUp, Siren, BriefcaseBusiness, BookOpenCheck, type LucideIcon } from "lucide-react";
+import { ArrowRight, Server, Briefcase, Wrench, Sparkles, LayoutDashboard, Antenna, KeyRound, Network, Router, Map, BellRing, Activity, ContactRound, UsersRound, ReceiptText, CreditCard, Package, CircleDollarSign, Landmark, PanelsTopLeft, TicketCheck, MapPinned, PackageSearch, ClipboardList, Gauge, CalendarClock, Smartphone, RefreshCcw, Bot, BrainCircuit, ChartNoAxesCombined, UserMinus, TrendingUp, Siren, BriefcaseBusiness, BookOpenCheck, Tv, MonitorPlay, Radio, type LucideIcon } from "lucide-react";
 import { PLATFORM_COLUMNS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
@@ -76,44 +76,68 @@ export const PlatformMegaMenu: React.FC<PlatformMegaMenuProps> = ({ onClose }) =
           })}
         </div>
 
-        {/* Two Product Cards */}
-        <div className="md:col-span-3 flex flex-col gap-4">
-          {/* Kashtrix OSS/BSS Card */}
-          <div className="flex-1 rounded-xl bg-gradient-to-br from-[#2B0D3A] to-[#4A1B7A] p-5 text-white flex flex-col justify-between relative overflow-hidden shadow-lg">
+        {/* Flagship Product Cards */}
+        <div className="md:col-span-3 flex flex-col gap-3">
+          {/* Kashtrix OSS/BSS + AI RADIUS Card */}
+          <div className="rounded-xl bg-gradient-to-br from-[#2B0D3A] to-[#4A1B7A] p-4 text-white flex flex-col justify-between relative overflow-hidden shadow-lg">
             <div className="absolute -top-10 -right-10 w-28 h-28 rounded-full bg-[#E11D72]/20 blur-2xl pointer-events-none" />
-            <div className="space-y-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase bg-white/15 text-[#FCE7F3]">
-                <Sparkles className="w-3 h-3 text-[var(--text-accent)]" /> Flagship Product
+            <div className="space-y-1.5">
+              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[9px] font-bold tracking-wider uppercase bg-white/15 text-[#FCE7F3]">
+                <Radio className="w-3 h-3 text-[#FF5CA8]" /> Flagship Core
               </span>
-              <h4 className="text-sm font-bold font-sora leading-tight">Kashtrix OSS/BSS</h4>
-              <p className="text-[11px] text-[#E8DFF0] leading-relaxed">
-                Unified telecom operations, billing, CRM, and AI agents in one platform.
+              <h4 className="text-xs font-bold font-sora leading-tight">OSS/BSS &amp; AI Agentic RADIUS</h4>
+              <p className="text-[11px] text-[#E8DFF0] leading-snug">
+                Autonomous FreeRADIUS AAA, billing, CRM, and AI NOC agents.
               </p>
             </div>
-            <div className="pt-4">
-              <Link href="/platform" onClick={onClose} className="w-full py-2 px-3 rounded-lg bg-white text-[#2B0F3D] font-sora font-bold text-xs hover:bg-[#F7F2FB] transition-all flex items-center justify-center gap-2 shadow-sm">
-                Explore OSS/BSS <ArrowRight className="w-3.5 h-3.5 text-[#4A1B7A]" />
+            <div className="pt-3 flex gap-2">
+              <Link href="/radius-management" onClick={onClose} className="flex-1 py-1.5 px-2.5 rounded-lg bg-white text-[#2B0F3D] font-sora font-bold text-[11px] hover:bg-[#F7F2FB] transition-all flex items-center justify-center gap-1 shadow-sm">
+                AI RADIUS <ArrowRight className="w-3 h-3 text-[#E11D72]" />
+              </Link>
+              <Link href="/platform" onClick={onClose} className="py-1.5 px-2.5 rounded-lg bg-white/15 text-white font-sora font-bold text-[11px] hover:bg-white/25 transition-all flex items-center justify-center">
+                OSS/BSS
               </Link>
             </div>
           </div>
 
-          {/* Kashtrix Syslog Card */}
-          <div className="flex-1 rounded-xl bg-gradient-to-br from-[#064E3B] to-[#155E75] p-5 text-white flex flex-col justify-between relative overflow-hidden shadow-lg">
-            <div className="absolute -top-10 -right-10 w-28 h-28 rounded-full bg-cyan-400/20 blur-2xl pointer-events-none" />
-            <div className="space-y-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase bg-white/15 text-cyan-200">
-                <Activity className="w-3 h-3 text-cyan-300" /> Standalone Product
+          {/* Cloud Playout (VPS) Card */}
+          <div className="rounded-xl bg-gradient-to-br from-[#0E7490] to-[#1D4ED8] p-4 text-white flex flex-col justify-between relative overflow-hidden shadow-lg">
+            <div className="space-y-1.5">
+              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[9px] font-bold tracking-wider uppercase bg-white/15 text-cyan-100">
+                <Tv className="w-3 h-3 text-cyan-200" /> Direct VPS Deploy
               </span>
-              <h4 className="text-sm font-bold font-sora leading-tight">Kashtrix Syslog</h4>
-              <p className="text-[11px] text-cyan-100 leading-relaxed">
-                Carrier-grade syslog collector with CGNAT law compliance archiving.
+              <h4 className="text-xs font-bold font-sora leading-tight">Kashtrix Cloud Playout</h4>
+              <p className="text-[11px] text-cyan-100 leading-snug">
+                Deploy 24/7 broadcast TV, IPTV &amp; OTT playout directly on any VPS.
               </p>
             </div>
-            <div className="pt-4">
-              <Link href="/syslog" onClick={onClose} className="w-full py-2 px-3 rounded-lg bg-white text-[#064E3B] font-sora font-bold text-xs hover:bg-cyan-50 transition-all flex items-center justify-center gap-2 shadow-sm">
-                Explore Syslog <ArrowRight className="w-3.5 h-3.5 text-[#155E75]" />
+            <div className="pt-3">
+              <Link href="/cloud-playout" onClick={onClose} className="w-full py-1.5 px-3 rounded-lg bg-white text-[#0E7490] font-sora font-bold text-[11px] hover:bg-cyan-50 transition-all flex items-center justify-center gap-1.5 shadow-sm">
+                Explore Cloud Playout <ArrowRight className="w-3 h-3" />
               </Link>
             </div>
+          </div>
+
+          {/* Digital Signage & Syslog Row */}
+          <div className="grid grid-cols-2 gap-2.5">
+            <Link
+              href="/digital-signage"
+              onClick={onClose}
+              className="rounded-xl bg-gradient-to-br from-[#4338CA] to-[#7C3AED] p-3 text-white flex flex-col justify-between shadow-md hover:opacity-95 transition-opacity"
+            >
+              <MonitorPlay className="w-4 h-4 text-indigo-200 mb-1.5" />
+              <div className="text-[11px] font-bold font-sora leading-tight">Digital Signage</div>
+              <div className="text-[10px] text-indigo-100 mt-0.5">Multi-screen CMS</div>
+            </Link>
+            <Link
+              href="/syslog"
+              onClick={onClose}
+              className="rounded-xl bg-gradient-to-br from-[#064E3B] to-[#155E75] p-3 text-white flex flex-col justify-between shadow-md hover:opacity-95 transition-opacity"
+            >
+              <Activity className="w-4 h-4 text-emerald-200 mb-1.5" />
+              <div className="text-[11px] font-bold font-sora leading-tight">Carrier Syslog</div>
+              <div className="text-[10px] text-emerald-100 mt-0.5">CGNAT Compliance</div>
+            </Link>
           </div>
         </div>
       </div>

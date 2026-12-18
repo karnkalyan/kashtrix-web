@@ -32,7 +32,22 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   {
     question: "Can Kashtrix replace separate tools like Splynx, Sonar, or Kiwi Syslog?",
     answer:
-      "Yes. Kashtrix eliminates operational silos by consolidating subscriber CRM, billing, RADIUS AAA, OLT/CPE management, syslog CGNAT logging, support ticketing, and field technician dispatch into one unified system with shared real-time telemetry.",
+      "Yes. Kashtrix eliminates operational silos by consolidating subscriber CRM, billing, AI Agentic RADIUS AAA, OLT/CPE management, syslog CGNAT logging, support ticketing, and field technician dispatch into one unified system with shared real-time telemetry.",
+  },
+  {
+    question: "What is Kashtrix AI Agentic RADIUS Management System?",
+    answer:
+      "Kashtrix AI Agentic RADIUS Management System combines active-active FreeRADIUS clustering (100,000+ PPS) with autonomous AI agents that detect auth anomalies, execute instant CoA/PoD speed shaping on billing events, auto-heal stuck PPPoE/IPoE sessions, and rebalance BNG traffic across MikroTik, Cisco ASR, Juniper MX, Nokia SR, and Huawei ME60 routers.",
+  },
+  {
+    question: "How does Kashtrix Cloud Playout work on a direct VPS?",
+    answer:
+      "Kashtrix Cloud Playout installs directly on any Ubuntu or Debian VPS (Hetzner, DigitalOcean, AWS, OVH, Contabo, or bare metal) in under 5 minutes. It provides 24/7 frame-accurate linear TV and OTT channel scheduling, live SRT/RTMP/HLS/UDP switching, real-time HTML5 graphics/tickers, auto-failover slates, and SCTE-35 ad markers without per-GB cloud egress fees.",
+  },
+  {
+    question: "What features are included in Kashtrix Digital Signage CMS?",
+    answer:
+      "Kashtrix Digital Signage CMS delivers multi-zone 4K layout design, dayparted and geo-targeted scheduling, synchronized video walls, offline-first local playback caching, live data widgets, emergency alert overrides, and Proof-of-Play analytics across Android TV, Fire TV, Raspberry Pi, Linux, Windows, webOS, and Tizen players.",
   },
 ];
 

@@ -61,6 +61,23 @@ export const DEFAULT_KEYWORDS = [
   "Single dashboard all device management system",
   "SNMP SSH Telnet device management ISP NMS",
   "MikroTik Nokia Cisco Juniper Huawei BDCOM ZTE FiberHome",
+  "AI agentic RADIUS management system",
+  "AI RADIUS AAA server for ISP",
+  "FreeRADIUS AI automation",
+  "agentic OSS BSS telecom platform",
+  "autonomous RADIUS CoA PoD management",
+  "PPPoE IPoE RADIUS management software",
+  "cloud playout software",
+  "VPS cloud playout server",
+  "direct VPS broadcast playout",
+  "24/7 cloud TV playout automation",
+  "IPTV OTT linear channel playout VPS",
+  "SRT RTMP HLS UDP cloud playout",
+  "digital signage CMS software",
+  "cloud digital signage management system",
+  "enterprise digital signage platform",
+  "multi screen video wall digital signage",
+  "Android TV digital signage player CMS",
 ];
 
 export function constructMetadata({
@@ -152,7 +169,7 @@ export function getOrganizationSchema() {
       height: 512,
     },
     image: "https://kashtrix.com/logo/logo.png",
-    description: "Kashtrix is an AI-powered ISP management and unified telecom OSS/BSS platform. It combines billing, CRM, FreeRADIUS AAA, network operations, OLT and BNG automation, carrier-grade syslog CGNAT compliance, and AI agents for ISPs, WISPs and FTTH operators.",
+    description: "Kashtrix is an AI-powered ISP management, unified telecom OSS/BSS, AI Agentic RADIUS management, carrier-grade syslog CGNAT compliance, VPS Cloud Playout, and enterprise Digital Signage CMS platform.",
     sameAs: [
       "https://facebook.com/kashtrix",
       "https://github.com/kashtrix",
@@ -180,9 +197,17 @@ export function getWebsiteSchema() {
     "@type": "WebSite",
     "@id": "https://kashtrix.com/#website",
     name: "Kashtrix — AI-Powered ISP Management & OSS/BSS Platform",
-    alternateName: ["Kashtrix ISP Management Software", "Kashtrix OSS/BSS", "Kashtrix Syslog Server", "Kashtrix AI Agents"],
+    alternateName: [
+      "Kashtrix ISP Management Software",
+      "Kashtrix OSS/BSS",
+      "Kashtrix AI Agentic RADIUS Management System",
+      "Kashtrix Cloud Playout",
+      "Kashtrix Digital Signage",
+      "Kashtrix Syslog Server",
+      "Kashtrix AI Agents",
+    ],
     url: "https://kashtrix.com/",
-    description: "AI-powered ISP management software and unified telecom OSS/BSS platform for billing, CRM, FreeRADIUS AAA, network automation, GPON OLT management, syslog CGNAT compliance and AI agents.",
+    description: "AI-powered telecom OSS/BSS, AI Agentic RADIUS management system, carrier-grade syslog CGNAT compliance, direct VPS Cloud Playout, and enterprise Digital Signage CMS platform.",
     inLanguage: "en-US",
     publisher: { "@id": "https://kashtrix.com/#organization" },
   };
@@ -348,6 +373,45 @@ export function getAIServerProductSchema() {
     description: "AI agents for telecom OSS/BSS and ISP network operations. Detect network faults, correlate alarms, assist NOC engineers, automate billing workflows, accelerate customer support and orchestrate field operations with policy-governed AI automation.",
     brand: { "@type": "Brand", name: "Kashtrix" },
     url: "https://kashtrix.com/ai-agents",
+  };
+}
+
+export function getRadiusManagementProductSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": "https://kashtrix.com/radius-management#product",
+    name: "Kashtrix AI Agentic RADIUS Management System",
+    image: "https://kashtrix.com/logo/logo.png",
+    description: "Autonomous AI Agentic RADIUS AAA management system built on high-concurrency FreeRADIUS clusters. Automates PPPoE, IPoE, DHCPv6, Hotspot authentication, real-time CoA/PoD dynamic speed shaping, BNG failover rebalancing, and zero-leakage OSS/BSS billing sync for MikroTik, Cisco ASR, Juniper MX, Nokia SR, and Huawei ME60.",
+    brand: { "@type": "Brand", name: "Kashtrix" },
+    url: "https://kashtrix.com/radius-management",
+  };
+}
+
+export function getCloudPlayoutProductSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": "https://kashtrix.com/cloud-playout#product",
+    name: "Kashtrix Cloud Playout — Direct VPS 24/7 Broadcast & OTT Playout Server",
+    image: "https://kashtrix.com/logo/logo.png",
+    description: "Deploy 24/7 broadcast-grade Cloud Playout directly on any Linux VPS (Ubuntu, Debian, Hetzner, DigitalOcean, AWS, OVH). Automate frame-accurate playlists, EPG schedules, live SRT/RTMP/HLS/UDP switching, HTML5 broadcast graphics, SCTE-35 ad markers, and multi-destination IPTV/OTT/YouTube streaming.",
+    brand: { "@type": "Brand", name: "Kashtrix" },
+    url: "https://kashtrix.com/cloud-playout",
+  };
+}
+
+export function getDigitalSignageProductSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": "https://kashtrix.com/digital-signage#product",
+    name: "Kashtrix Digital Signage CMS — Enterprise Multi-Screen & Cloud Display Platform",
+    image: "https://kashtrix.com/logo/logo.png",
+    description: "Enterprise Cloud & On-Premise Digital Signage CMS for managing thousands of screens, video walls, retail menus, corporate lobbies, and DOOH displays. Features multi-zone drag-and-drop layouts, offline-first caching, dayparting schedules, live data widgets, Android/FireTV/Raspberry Pi/WebOS players, and proof-of-play analytics.",
+    brand: { "@type": "Brand", name: "Kashtrix" },
+    url: "https://kashtrix.com/digital-signage",
   };
 }
 

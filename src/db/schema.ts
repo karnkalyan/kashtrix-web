@@ -34,3 +34,15 @@ export const auditLogs = pgTable("audit_logs", {
   performedBy: varchar("performed_by", { length: 100 }).default("AI Automation Agent"),
   timestamp: timestamp("timestamp").defaultNow().notNull(),
 });
+
+export const adminUsers = pgTable("admin_users", {
+  id: serial("id").primaryKey(),
+  email: varchar("email", { length: 255 }).notNull().unique(),
+  name: varchar("name", { length: 255 }).notNull(),
+  role: varchar("role", { length: 100 }).default("Super Admin").notNull(),
+  passwordHash: text("password_hash").notNull(),
+  isActive: boolean("is_active").default(true).notNull(),
+  passwordUpdatedAt: timestamp("password_updated_at").defaultNow().notNull(),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});

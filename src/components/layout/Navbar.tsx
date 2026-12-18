@@ -81,7 +81,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onRequestDemo }) => {
             <button
               className={cn(
                 "flex items-center gap-1.5 px-3 py-2 rounded-lg transition-colors",
-                activeMenu === "platform" || pathname.startsWith("/platform") || pathname.startsWith("/oss") || pathname.startsWith("/bss") || pathname.startsWith("/syslog")
+                activeMenu === "platform" || pathname.startsWith("/platform") || pathname.startsWith("/oss") || pathname.startsWith("/bss") || pathname.startsWith("/syslog") || pathname.startsWith("/radius-management") || pathname.startsWith("/cloud-playout") || pathname.startsWith("/digital-signage")
                   ? "text-[var(--text-primary)] bg-[var(--surface-purple)]"
                   : "hover:text-[var(--text-link)] hover:bg-[var(--surface-2)]"
               )}

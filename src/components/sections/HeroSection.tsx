@@ -77,7 +77,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestDemo }) => {
             <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-purple-500/30 bg-[var(--surface-1)]/90 px-3 py-1 sm:px-4 sm:py-1.5 shadow-sm backdrop-blur-md dark:border-purple-500/40 dark:bg-[var(--surface-2)]/90">
               <span className="h-2 w-2 rounded-full bg-[#E11D72] animate-pulse shadow-[0_0_10px_#E11D72]" />
               <span className="font-sora text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-primary)]">
-                Two Products · One Telecom OS
+                OSS/BSS · AI RADIUS · Cloud Playout · Digital Signage
               </span>
             </div>
 
@@ -100,7 +100,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRequestDemo }) => {
 
             {/* Description */}
             <p className="mx-auto mt-4 sm:mt-6 max-w-xl font-inter text-sm sm:text-base leading-6 sm:leading-7 text-[var(--text-secondary)] lg:mx-0">
-              <strong className="text-[var(--text-primary)]">Kashtrix</strong> is an AI-powered ISP management and telecom OSS/BSS platform that unifies billing, CRM, FreeRADIUS AAA, subscriber management, network operations, OLT and BNG automation, inventory, field operations, syslog and AI agents for ISPs, WISPs and FTTH operators.
+              <strong className="text-[var(--text-primary)]">Kashtrix</strong> is an AI-native Telecom OSS/BSS and <strong className="text-[var(--text-primary)]">AI Agentic RADIUS Management System</strong> unifying billing, CRM, FreeRADIUS AAA, OLT/BNG automation, carrier syslog, plus <strong className="text-[var(--text-primary)]">Direct-VPS Cloud Playout</strong> and <strong className="text-[var(--text-primary)]">Enterprise Digital Signage CMS</strong>.
             </p>
 
             {/* Action Buttons */}

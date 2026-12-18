@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { TrustStrip } from "@/components/sections/TrustStrip";
+import { ProductSuiteShowcase } from "@/components/sections/ProductSuiteShowcase";
 import { OSSBSSShowcase } from "@/components/sections/OSSBSSShowcase";
 import { MCPServerSection } from "@/components/sections/MCPServerSection";
 import { AIAgents } from "@/components/sections/AIAgents";
@@ -19,6 +20,7 @@ export const HomeClient: React.FC = () => {
     <main className="w-full overflow-hidden bg-[var(--page-bg)]">
       <HeroSection onRequestDemo={() => setIsDemoModalOpen(true)} />
       <TrustStrip />
+      <ProductSuiteShowcase />
       <OSSBSSShowcase />
       <MCPServerSection />
       <AIAgents />
